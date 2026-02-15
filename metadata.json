@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of تطبيق Obay التعليمي",
+  "description": "تطبيق لإنشاء وإدارة الاختبارات التفاعلية مع دعم الذكاء الاصطناعي",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
